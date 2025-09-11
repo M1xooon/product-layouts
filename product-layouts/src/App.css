@@ -1,55 +1,62 @@
-.app {
+@import url('https://fonts.googleapis.com/icon?family=Material+Icons');
+
+.store {
   padding: 20px;
-  text-align: center;
 }
 
-header {
+.toolbar {
+  display: flex;
+  justify-content: flex-end;
   margin-bottom: 20px;
 }
 
-.controls button {
-  margin: 0 5px;
-  padding: 8px 16px;
+.toolbar button {
+  background: none;
+  border: none;
+  font-size: 28px;
   cursor: pointer;
 }
 
-.grid {
+.cards-view {
   display: flex;
   flex-wrap: wrap;
   gap: 20px;
-  justify-content: center;
 }
 
-.list {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 20px;
-}
-
-.product-card {
-  border: 1px solid #ccc;
+.shop-card {
+  border: 1px solid #ddd;
   padding: 10px;
+  width: 200px;
   border-radius: 8px;
   text-align: center;
-  width: 200px;
-  position: relative;
 }
 
-.product-card img {
-  width: 100%;
+.shop-card img {
+  max-width: 100%;
   border-radius: 8px;
 }
 
-.product-card .color {
-  width: 20px;
-  height: 20px;
-  border-radius: 50%;
-  margin: 5px auto;
+.list-view {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.material-icons {
-  cursor: pointer;
-  color: #646cff;
-  margin-top: 5px;
+.shop-item {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.shop-item img {
+  width: 100px;
+  margin-right: 20px;
+  border-radius: 6px;
+}
+
+.price {
+  font-weight: bold;
+  color: #333;
 }
